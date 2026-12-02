@@ -2,10 +2,7 @@
 ![image](https://github.com/JinyunNiu/SpaTemporal/blob/main/Overview.jpg)
 
 ## Overview
-Spatiotemporal transcriptomics enables the characterization of gene expression dynamics within a spatial context over time, offering unprecedented opportunities to study complex biological processes such as development, tissue remodeling, and disease progression. However, significant morphological expansion and non-linear spatiotemporal evolution during developmental stages pose substantial challenges for the precise alignment and integration of multi-slice data across discrete time points.
-Here, we present SpaTemporal, a deep learning framework designed to integrate spatiotemporal transcriptomics data across multiple species and states. SpaTemporal employs a standardized pre-alignment strategy to correct systematic spatial discrepancies between different time points. By constructing a three-dimensional spatiotemporal graph that incorporates both temporal progression and spatial information, SpaTemporal leverages spatiotemporal graph neural networks to jointly model spatial and temporal dependencies. Furthermore, a cross-temporal triplet constraint is introduced to ensure the temporal smoothness and consistency of representations across similar tissue regions.
-Comprehensive benchmarking across various platforms, resolutions, and species demonstrates that SpaTemporal significantly outperforms existing methods in identifying dynamic spatial domains. Moreover, by constructing a pseudo-spatiotemporal maps of spatial domains, SpaTemporal elucidates complex lineage dynamics during mouse embryonic development and precisely identifies key spatially variable and temporally associated genes. In a longitudinal mouse model of Alzheimer’s disease, SpaTemporal accurately delineates the evolutionary trajectory of pathological domains driven by Aβ deposition, successfully uncovering critical biomarkers associated with plaque progression.
-Overall, SpaTemporal provides a powerful computational solution for deciphering the development of complex biological tissues within a spatiotemporal transcriptomics framework.
+Biological development involves the emergence, expansion, and spatial reorganization of tissues and cell populations. Although spatiotemporal transcriptomics provides spatially resolved observations across developmental stages, inferring developmental trajectories from discrete tissue sections remains challenging due to pronounced morphological deformation and spatiotemporal heterogeneity. Here, we present SpaTemporal, a scalable deep learning framework for reconstructing developmental trajectories at the tissue and cell-type levels from spatiotemporal transcriptomics data. SpaTemporal constructs a three-dimensional spatiotemporal graph and combines masked self-supervised learning with cross-temporal triplet learning to generate temporally consistent latent representations. Based on these integrated representations and aligned spatial coordinates, SpaTemporal performs cross-temporal spatial matching to characterize spatial domain dynamics and reconstruct continuous developmental trajectories. Systematic benchmarking demonstrates that SpaTemporal outperforms competing methods in spatial domain identification and achieves anatomically coherent spatial alignment across diverse datasets. Applied to mouse embryogenesis, SpaTemporal efficiently integrates over 500,000 spots across eight stages, surpassing the scalability limits of existing tools to reveal the continuity and remodeling of major organs, while resolving fine-grained regional dynamics in the developing mouse brain. Analyses of the axolotl telencephalon and Alzheimer's disease mouse brains further uncover putative transitions from immature to mature neurons and candidate pathological domains enriched in complement genes. Together, SpaTemporal provides a versatile framework for investigating dynamic tissue organization and lineage relationships in complex biological systems.
 
 ## Datasets
 All data used in this work are available at: https://zenodo.org/records/19591185.<br><br>
@@ -17,12 +14,13 @@ The Alzheimer's disease mouse dataset can be downloaded here: https://singlecell
 
 ```text
 SpaTemporal/
-├── graph_3D.py/     # Constructing spatiotemporal graph
-├── mnn.py/          # Constructing triples across time points
-├── module.py/       # core network and mask data augmentation
-├── process.py/      # Data preprocessing
-├── train.py         # Model training
-└── utils.py         # Clustering and visualization
+├── alignment.py    # Spatial alignment
+├── graph_3D.py     # Spatiotemporal graph construction
+├── mnn.py          # Cross-time-point triplet construction
+├── module.py       # Core network and masking-based data augmentation
+├── process.py      # Data preprocessing
+├── train.py        # Model training
+└── utils.py        # Clustering and visualization
 ```
 
 ## Installations
