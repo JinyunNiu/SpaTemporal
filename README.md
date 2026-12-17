@@ -42,6 +42,12 @@ Quick Start: https://spatemporal-tutorials.readthedocs.io/en/latest/
 - Tutorial 7: Integrating mouse brain data across ages and Alzheimer’s disease conditions
 - Tutorial 8: Cross-stage correspondence and trajectory visualization of developmental mouse embryo data
 
+## Benchmarking
+
+To facilitate reproducibility, we provide the Jupyter notebooks and corresponding source code for all 12 competing methods evaluated in this study. These methods include GraphST, ICP, PASTE, PASTE2, SANTO, SEDR, SLAT, STAGATE, STAligner, STIFT, SpaBatch, and spCLUE.
+
+All benchmarking notebooks and supporting code are available in the `Benchmarking/` directory. Each method is accompanied by a dedicated Jupyter notebook and a corresponding source code directory.
+
 ## Contact details
 If you have any questions, please contact niujinyun@aliyun.com.
 
