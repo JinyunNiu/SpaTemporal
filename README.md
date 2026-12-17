@@ -27,18 +27,20 @@ SpaTemporal/
 - NVIDIA GPU (Nvidia GeForce RTX 4090).
 - `pip install -r requiremnt.txt`
   
-## Running demo
-TThis step-by-step tutorial (7 chapters) covers the complete workflow for spatial-temporal data alignment and integration, leading directly to downstream domain identification.
+## Running demos
 
-Quick Start: https://spatemporal-tutorials.readthedocs.io/en/latest/.
+These eight step-by-step tutorials demonstrate the complete SpaTemporal workflow, covering spatial alignment, spatiotemporal data integration, spatial domain identification, cross-stage correspondence, and developmental trajectory reconstruction and visualization.
+
+Quick Start: https://spatemporal-tutorials.readthedocs.io/en/latest/
 
 - Tutorial 1: Alignment of developmental mouse embryo data
 - Tutorial 2: Alignment of developmental axolotl telencephalon data
-- Tutorial 3: Aligning different states and time periods of Alzheimer’s disease mice data
+- Tutorial 3: Alignment of mouse brain data across ages and Alzheimer’s disease conditions
 - Tutorial 4: Integrating developmental mouse embryo data
 - Tutorial 5: Integrating developmental mouse brain data
 - Tutorial 6: Integrating developmental axolotl telencephalon data
-- Tutorial 7: Integrating Alzheimer’s mouse brain data
+- Tutorial 7: Integrating mouse brain data across ages and Alzheimer’s disease conditions
+- Tutorial 8: Cross-stage correspondence and trajectory visualization of developmental mouse embryo data
 
 ## Contact details
 If you have any questions, please contact niujinyun@aliyun.com.
